@@ -6,6 +6,7 @@ import { NavBar } from "../component/NarBars"
 import { Heading } from "../component/Header"
 import { FAQ } from "../component/FAQ"
 import { WhyChooseUs } from "../component/WhyChooseUs"
+import { Stat } from "../component/Stat"
 
 
 
@@ -14,6 +15,7 @@ export function About(){
         <>
           <Heading/>
           <NavBar/>
+          <Stat/>
           <WhyChooseUs/>
           <FAQ/>
           {/*<Client/>*/}
