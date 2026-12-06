@@ -19,7 +19,7 @@ const navItems = [
   { name: "Home", path: "/" },
   { name: "About", path: "/about" },
   { name: "Services", path: "/service" },
-  { name: "Clients", path: "/clients" },
+  { name: "Portfolio", path: "/portfolio" },
   { name: "Book Now", path: "/book" },
 ];
 

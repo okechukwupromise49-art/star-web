@@ -9,6 +9,8 @@ import { NavBar } from "./component/NarBars";
 import { BookNow } from "./page/BookNow";
 
 import WhatsAppButton from "./component/WhatsAppButton";
+import { Portfolio } from "./component/Portfolio";
+import { Port } from "./page/Port";
 
 function App() {
   return (
@@ -20,6 +22,7 @@ function App() {
         <Route path="/service" element={<Services />} />
         <Route path="/nar" element={<NavBar />} />
         <Route path="/book" element={<BookNow />} />
+        <Route path="/portfolio" element={<Port />} />
       </Routes>
 
       {/* Floating WhatsApp button */}
