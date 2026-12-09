@@ -14,12 +14,17 @@ import {
   CheckCircle2,
 } from "lucide-react";
 
-import Solar from "../assets/Solar.jpg";
+
+import Solar from "../assets/Felicitysolar.png";
 import Machine from "../assets/Machine.jpg";
 import Cctv from "../assets/Cctv.jpg";
 import App from "../assets/App.png";
+import Logoedit from "../assets/Logoedit.png";
 import Ml from "../assets/Ml.jpg";
-import Web from "../assets/Web.png";
+import Web from "../assets/Web.webp";
+import VideoEditing from "../assets/VideoEditing.webp";
+import Digital from "../assets/Digital.webp";
+import Frontend from "../assets/Frontend.webp";
 
 const serviceGroups = [
   {
@@ -41,7 +46,7 @@ const serviceGroups = [
       {
         title: "Frontend & Backend",
         desc: "Complete full-stack applications, APIs and scalable backend systems.",
-        img: Web,
+        img: Frontend,
         icon: Code2,
       },
       {
@@ -65,13 +70,13 @@ const serviceGroups = [
       {
         title: "Video Editing",
         desc: "Professional video production and editing for brands and businesses.",
-        img: Ml,
+        img: VideoEditing,
         icon: Video,
       },
       {
         title: "Digital Marketing",
         desc: "Digital strategies that increase visibility and attract the right audience.",
-        img: Web,
+        img: Digital,
         icon: Megaphone,
       },
       {
@@ -95,7 +100,7 @@ const serviceGroups = [
       {
         title: "Logo Design",
         desc: "Distinctive visual identities that make your brand memorable.",
-        img: App,
+        img: Logoedit,
         icon: Palette,
       },
     ],

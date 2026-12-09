@@ -6,7 +6,8 @@ import Machine from "../assets/Machine.jpg";
 import Cctv from "../assets/Cctv.jpg";
 import App from "../assets/App.png";
 import Ml from "../assets/Ml.jpg";
-import Web from "../assets/Web.png";
+import Web from "../assets/Web.webp";
+import Solor from "../assets/Felicitysolar.png";
 
 const projects = [
   {
