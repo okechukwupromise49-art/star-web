@@ -91,10 +91,10 @@ export function Footer() {
           <div>
             <Link to="/" className="inline-flex items-center gap-1 mb-6">
               <span className="text-3xl font-extrabold tracking-tight text-white">
-                STAR
+                STARTHERA
               </span>
               <span className="text-3xl font-extrabold tracking-tight text-blue-400">
-                TECH
+                GROUP
               </span>
               <span className="text-blue-400 text-2xl">.</span>
             </Link>
@@ -233,7 +233,7 @@ export function Footer() {
         <div className="border-t border-white/[0.08] py-7 flex flex-col md:flex-row items-center justify-between gap-5">
 
           <p className="text-xs text-gray-500 text-center md:text-left">
-            © {new Date().getFullYear()} STAR TECH. All rights reserved.
+            © {new Date().getFullYear()} STARTHERA GROUP. All rights reserved.
           </p>
 
           <div className="flex flex-wrap justify-center items-center gap-6 text-xs">

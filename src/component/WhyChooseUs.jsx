@@ -79,13 +79,13 @@ export function WhyChooseUs() {
 
           <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-400/20 text-blue-400 text-xs font-bold uppercase tracking-[0.2em]">
             <Sparkles size={14} />
-            The STAR TECH Advantage
+            The STARTHERA GROUP Advantage
           </span>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mt-7 leading-tight">
             Why Choose
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
-              STAR TECH?
+              STARTHERA GROUP?
             </span>
           </h2>
 
@@ -110,7 +110,7 @@ export function WhyChooseUs() {
             </h3>
 
             <p className="text-gray-400 leading-8 mt-6 text-sm sm:text-base">
-              At STAR TECH, we believe technology should do more than
+              At STARTHERA GROUP, we believe technology should do more than
               look impressive. It should solve problems, improve
               efficiency and create measurable value.
             </p>

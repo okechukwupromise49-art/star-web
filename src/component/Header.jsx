@@ -56,7 +56,7 @@ export function Heading() {
 
             <div className="flex flex-col">
               <span className="text-xl font-bold leading-none tracking-tight text-white sm:text-2xl">
-                STAR <span className="text-blue-400">TECH</span>
+                STARTHERA <span className="text-blue-400">GROUP</span>
               </span>
 
               <span className="mt-1.5 text-[8px] font-semibold uppercase tracking-[0.25em] text-slate-500 sm:text-[9px]">
