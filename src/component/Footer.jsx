@@ -65,7 +65,7 @@ export function Footer() {
 
               <p className="text-gray-400 mt-5 max-w-xl leading-7">
                 From innovative software and AI solutions to digital growth,
-                solar energy and security systems, STAR TECH is ready to help
+                solar energy and security systems, STARTHERA GROUP is ready to help
                 you move forward.
               </p>
             </div>

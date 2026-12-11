@@ -20,7 +20,7 @@ const projects = [
     challenge:
       "Unreliable electricity can disrupt business operations and everyday activities.",
     solution:
-      "This sample project showcases how STAR TECH approaches solar energy planning, system installation and power solutions based on client requirements.",
+      "This sample project showcases how STARTHERA GROUP approaches solar energy planning, system installation and power solutions based on client requirements.",
     technologies: ["Solar Installation", "Energy Systems", "Power Solutions"],
     number: "01",
   },

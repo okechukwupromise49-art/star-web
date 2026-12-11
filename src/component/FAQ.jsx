@@ -11,19 +11,19 @@ import {
 const faqs = [
   {
     category: "General",
-    question: "What is STAR TECH and what services do you offer?",
+    question: "What is STARTHERA GROUP and what services do you offer?",
     answer:
-      "STAR TECH is a technology and solutions company focused on helping individuals and businesses grow through innovation. Our services include website and mobile application development, AI and machine learning solutions, digital marketing, graphic design, video production, solar installation, CCTV and security systems.",
+      "STARTHERA GROUP is a technology and solutions company focused on helping individuals and businesses grow through innovation. Our services include website and mobile application development, AI and machine learning solutions, digital marketing, graphic design, video production, solar installation, CCTV and security systems.",
   },
   {
     category: "Projects & Services",
-    question: "Can STAR TECH build a custom website or mobile application?",
+    question: "Can STARTHERA GROUP build a custom website or mobile application?",
     answer:
       "Yes. We develop customized websites, web applications and mobile application solutions based on your business goals, audience and requirements. We work with clients from the planning stage through development, testing and deployment.",
   },
   {
     category: "Pricing",
-    question: "How much does it cost to work with STAR TECH?",
+    question: "How much does it cost to work with STARTHERA GROUP?",
     answer:
       "Our pricing depends on the type, complexity and requirements of each project. After understanding your needs, we provide a suitable proposal and quotation before work begins. Contact us for a project assessment.",
   },
@@ -41,31 +41,31 @@ const faqs = [
   },
   {
     category: "Projects & Services",
-    question: "Does STAR TECH provide AI and automation solutions?",
+    question: "Does STARTHERA GROUP provide AI and automation solutions?",
     answer:
       "Yes. We explore and develop AI-powered solutions, machine learning applications, intelligent automation and AI integrations that help businesses improve workflows, make better use of data and deliver better experiences.",
   },
   {
     category: "Support",
-    question: "Will STAR TECH provide support after project delivery?",
+    question: "Will STARTHERA GROUP provide support after project delivery?",
     answer:
       "Yes. We can provide post-delivery support and maintenance based on the support arrangement agreed upon for your project. This may include troubleshooting, updates, improvements and technical assistance.",
   },
   {
     category: "Energy & Security",
-    question: "Does STAR TECH handle solar installation and CCTV projects?",
+    question: "Does STARTHERA GROUP handle solar installation and CCTV projects?",
     answer:
       "Yes. We provide solar energy and CCTV/security system services. Each project begins with understanding the client's requirements and assessing the appropriate solution for the property or business.",
   },
   {
     category: "Working With Us",
-    question: "Can startups and small businesses work with STAR TECH?",
+    question: "Can startups and small businesses work with STARTHERA GROUP?",
     answer:
       "Absolutely. We welcome individuals, startups, small businesses and established organizations. Our solutions are designed around each client's needs, available budget and growth objectives.",
   },
   {
     category: "Working With Us",
-    question: "How do I get started with STAR TECH?",
+    question: "How do I get started with STARTHERA GROUP?",
     answer:
       "Getting started is simple. Reach out through our contact page, WhatsApp or email. Tell us about your idea or business challenge, and our team will discuss your requirements and the next steps.",
   },
@@ -119,7 +119,7 @@ export function FAQ() {
 
           <p className="text-gray-400 mt-6 leading-8 text-sm sm:text-base">
             Have questions about our services, pricing or how we work?
-            Find answers to some of the most common questions about STAR TECH.
+            Find answers to some of the most common questions about STARTHERA GROUP.
           </p>
         </div>
 
@@ -270,7 +270,7 @@ export function FAQ() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 mt-5 text-blue-400 font-semibold text-sm"
           >
-            Chat with STAR TECH
+            Chat with STARTHERA GROUP
             <ArrowUpRight size={17} />
           </a>
         </div>

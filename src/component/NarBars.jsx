@@ -179,7 +179,7 @@ export function NavBar() {
             <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-blue-400/20 bg-blue-400/[0.07] px-4 py-2">
               <Sparkles size={15} className="text-blue-400" />
               <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-blue-300">
-                STAR TECH · INNOVATION STUDIO
+                STARTHERA GROUP · BUILDING BEYOND BOUNDARIES
               </span>
             </div>
 
@@ -202,7 +202,7 @@ export function NavBar() {
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
 
               <Link
-                to="/apply"
+                to="/book"
                 className="group inline-flex items-center justify-center gap-3 rounded-xl bg-blue-600 px-8 py-4 font-semibold text-white shadow-xl shadow-blue-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500"
               >
                 Start a Project
@@ -381,14 +381,14 @@ export function NavBar() {
         </div>
       </section>
 
-      {/* ================= WHY STAR TECH ================= */}
+      {/* ================= WHY STARTHERA GROUP ================= */}
       <section className="border-t border-white/[0.06] bg-[#0b1321] py-24 sm:py-28">
 
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
           <div className="mx-auto mb-16 max-w-2xl text-center">
             <span className="mb-4 block text-xs font-bold uppercase tracking-[0.22em] text-blue-400">
-              The STAR TECH Difference
+              The STARTHERA GROUP Difference
             </span>
 
             <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">
@@ -474,7 +474,7 @@ export function NavBar() {
               to="/about"
               className="inline-flex items-center justify-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-8 py-4 font-semibold text-white transition-all hover:bg-white/10"
             >
-              Discover STAR TECH
+              Discover STARTHERA GROUP
               <ArrowRight size={18} />
             </Link>
 

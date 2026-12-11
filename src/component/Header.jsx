@@ -49,7 +49,7 @@ export function Heading() {
             <div className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] p-1 transition-all duration-300 group-hover:border-blue-400/40 group-hover:shadow-lg group-hover:shadow-blue-500/10">
               <img
                 src={Logo}
-                alt="Star Tech"
+                alt="STARTHERA GROUP"
                 className="h-full w-full rounded-lg object-contain"
               />
             </div>
@@ -179,7 +179,7 @@ export function Heading() {
               </Link>
 
               <p className="mt-5 text-center text-[10px] uppercase tracking-[0.2em] text-slate-600">
-                STAR TECH · Building What's Next
+                STARTHERA GROUP · Building What's Next
               </p>
 
             </div>

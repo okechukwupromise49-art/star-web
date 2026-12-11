@@ -17,12 +17,12 @@ export function Home(){
           <Heading/>
           <NavBar/>
          {/**<Client/> */}
-
+        <WhyChooseUs/>
          <Service/>
          <Stat/>
          <Portfolio/>
          <FAQ/>
-         <WhyChooseUs/>
+         
           <Footer/>
           
 
