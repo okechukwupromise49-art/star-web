@@ -19,8 +19,12 @@ import Solar from "../assets/Felicitysolar.png";
 import Machine from "../assets/Machine.jpg";
 import Cctv from "../assets/Cctv.jpg";
 import App from "../assets/App.png";
+import Email from "../assets/Email.png";
+import Ads from "../assets/Ads.png";
+import AiVideo from "../assets/AiVideo.png";
+import Graphic from "../assets/Graphic.png";
 import Logoedit from "../assets/Logoedit.png";
-import Ml from "../assets/Ml.jpg";
+import Ml from "../assets/Ml.png";
 import Web from "../assets/Web.webp";
 import VideoEditing from "../assets/VideoEditing.webp";
 import Digital from "../assets/Digital.webp";
@@ -64,7 +68,7 @@ const serviceGroups = [
       {
         title: "AI Video Creation",
         desc: "Engaging AI-powered videos for marketing, storytelling and social media.",
-        img: Ml,
+        img: AiVideo,
         icon: Video,
       },
       {
@@ -82,19 +86,19 @@ const serviceGroups = [
       {
         title: "Ads Management",
         desc: "Strategic advertising campaigns across Google, Facebook and Instagram.",
-        img: Web,
+        img: Ads,
         icon: Megaphone,
       },
       {
         title: "Email Marketing",
         desc: "Email campaigns and automation designed to nurture and convert leads.",
-        img: Web,
+        img: Email,
         icon: Megaphone,
       },
       {
         title: "Graphic Design",
         desc: "Creative visuals, promotional materials and professional brand assets.",
-        img: App,
+        img: Graphic,
         icon: Palette,
       },
       {
