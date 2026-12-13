@@ -185,7 +185,7 @@ Sent through the STARTHERA website.
               </div>
 
               <a
-                href="https://wa.me/2347032177515"
+                href="https://wa.me/2349049153775"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 flex items-center justify-between rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold transition hover:border-green-500/40 hover:bg-green-500/10"

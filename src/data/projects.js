@@ -1,12 +1,20 @@
 
 // src/data/projects.js
 
-import Solar from "../assets/Solar.jpg";
+import Solar2 from "../Portfolio/Solar2.jpg";
+import Solar from "../Portfolio/solar.jpg";
 import Machine from "../assets/Machine.jpg";
-import Cctv from "../assets/Cctv.jpg";
+import Solar1 from "../Portfolio/Solar.jpg";
+import Solar3 from "../Portfolio/Solar3.jpg";
+import Solar4 from "../Portfolio/Solar4.jpg";
+import Solar5 from "../Portfolio/Solar5.jpg";
+import Mach from "../Portfolio/Mach.jpg";
+import Mach2 from "../Portfolio/Mach2.jpg";
+import Cctv from "../Portfolio/Cctv.jpg";
 import App from "../assets/App.png";
 import Ml from "../assets/Ml.jpg";
 import Web from "../assets/Web.webp";
+
 
 export const projects = [
   {
@@ -14,7 +22,14 @@ export const projects = [
     slug: "solar-energy-solutions",
     title: "Solar Energy Solutions",
     category: "Energy & Infrastructure",
-    image: Solar,
+    images: [
+      { src: Solar5, alt: "Solar Panel Installation" },
+  { src: Solar1, alt: "Solar Installation Project" },
+  { src: Solar4, alt: "Solar Inverter Installation" },
+  { src: Solar2, alt: "Solar Inverter Installation" },
+  { src: Solar3, alt: "Solar Energy System" },
+  { src: Solar, alt: "Solar Energy System" },
+],
     number: "01",
     description:
       "Reliable solar energy solutions designed to provide efficient power systems for homes, businesses and organizations.",
@@ -23,10 +38,44 @@ export const projects = [
     solution:
       "Our approach focuses on solar energy planning, system installation and power solutions based on individual client requirements.",
     technologies: [
-      "Solar Installation",
-      "Energy Systems",
-      "Power Solutions",
-    ],
+  // Solar Energy Technologies
+  "Solar Installation",
+  "Solar Panel Technology",
+  "Photovoltaic (PV) Systems",
+  "Monocrystalline Solar Panels",
+  "Polycrystalline Solar Panels",
+  "Bifacial Solar Panels",
+  "Hybrid Solar Systems",
+  "Off-Grid Solar Systems",
+  "On-Grid Solar Systems",
+
+  // Solar Streetlight Technologies
+  "Solar Street Lights",
+  "All-in-One Solar Street Lights",
+  "Integrated Solar Street Lights",
+  "Split-Type Solar Street Lights",
+  "Smart Street Lighting Systems",
+  "LED Street Lighting",
+  "Solar Floodlights",
+  "Motion Sensor Lighting",
+  "Automatic Lighting Control",
+  "Photocell Light Sensors",
+
+  // Power & Energy Systems
+  
+  "Solar Inverter Technology",
+  "Hybrid Inverters",
+  "Pure Sine Wave Inverters",
+  "Solar Charge Controllers",
+  "MPPT Technology",
+  "PWM Charge Controllers",
+  "Lithium Battery Technology",
+  "LiFePO4 Battery Systems",
+  "Deep-Cycle Battery Systems",
+  
+
+ 
+],
     overview:
       "We approach energy projects by considering power requirements, equipment capacity, installation conditions and the client's long-term energy needs.",
     objectives: [
@@ -36,11 +85,43 @@ export const projects = [
       "Provide a practical solution for reliable power.",
     ],
     services: [
-      "Solar system planning",
-      "Inverter installation",
-      "Battery and panel integration",
-      "Energy system support",
-    ],
+  "Solar System Planning",
+  "Inverter Installation",
+  "Battery and Panel Integration",
+  "Energy System Support",
+  "Residential Solar Installation",
+  "Commercial Solar Installation",
+  "Industrial Solar Installation",
+  "Solar Streetlight Installation",
+  "Solar Streetlight Sales and Supply",
+  "Solar Floodlight Installation",
+  "Solar Panel Sales and Supply",
+  "Solar Inverter Sales and Supply",
+  "Solar Battery Sales and Supply",
+  "Hybrid Solar System Installation",
+  "Off-Grid Solar System Installation",
+  "On-Grid Solar System Installation",
+  "Solar System Design and Configuration",
+  "Solar Load Assessment",
+  "Energy Audit and Consultation",
+  "Power Backup Solutions",
+  "Inverter and Battery Replacement",
+  "Solar System Repair and Troubleshooting",
+  "Solar System Maintenance and Servicing",
+  "Solar Panel Cleaning and Maintenance",
+  "Battery Bank Installation",
+  "Solar Charge Controller Installation",
+  "Solar System Upgrades and Expansion",
+  "Solar Water Pump Installation",
+  "Solar CCTV Power Solutions",
+  "Smart Energy Monitoring",
+  "Electrical Wiring and Installation",
+  "Energy Storage Solutions",
+  "Solar System Inspection",
+  "Solar System Testing and Commissioning",
+  "Preventive Maintenance",
+  "Energy Efficiency Consultation"
+],
     nextSteps:
       "Every solar installation should be assessed according to the property, expected load and available equipment.",
   },
@@ -50,7 +131,13 @@ export const projects = [
     slug: "industrial-equipment",
     title: "Industrial Equipment Solutions",
     category: "Technical Services",
-    image: Machine,
+    images: [
+       { src: Mach2, alt: "Solar Installation Project" },
+      { src: Machine, alt: "Solar Panel Installation" },
+  { src: Mach, alt: "Solar Installation Project" },
+ 
+
+],
     number: "02",
     description:
       "Technical equipment support and machine solutions focused on helping organizations maintain reliable operations.",
@@ -72,11 +159,19 @@ export const projects = [
       "Improve operational reliability.",
     ],
     services: [
-      "Technical assessment",
-      "Equipment support",
-      "Maintenance guidance",
-      "Technical consultation",
-    ],
+      "Technical Assessment",
+      "Equipment Support",
+      "Maintenance Guidance",
+      "Technical Consultation",
+      "Photocopier Repair",
+      "Photocopier Sales and Supply",
+      "Photocopier Servicing",
+      "Photocopier Exchange and Swap",
+      "Photocopier Installation and Setup",
+      "Photocopier Troubleshooting",
+      "Photocopier Parts Replacement",
+      "Preventive Maintenance"
+],
     nextSteps:
       "The appropriate technical solution depends on the equipment type and the specific operational challenge.",
   },
@@ -108,11 +203,32 @@ export const projects = [
       "Support effective monitoring.",
     ],
     services: [
-      "CCTV installation",
-      "Camera positioning",
-      "Surveillance planning",
-      "Security system support",
-    ],
+        "CCTV Installation",
+        "Camera Positioning",
+        "Surveillance Planning",
+        "Security System Support",
+        "CCTV Camera Sales and Supply",
+        "CCTV System Maintenance",
+        "CCTV Repair and Troubleshooting",
+        "IP Camera Installation",
+        "Wireless CCTV Installation",
+        "Remote Monitoring Setup",
+        "Mobile App CCTV Configuration",
+        "DVR and NVR Installation",
+        "DVR and NVR Configuration",
+        "Security Camera Upgrades",
+        "Video Surveillance System Design",
+        "Access Control System Installation",
+        "Biometric Security Installation",
+        "Video Doorbell Installation",
+        "Motion Detection Configuration",
+        "Network and Camera Configuration",
+        "CCTV System Inspection",
+        "Security System Integration",
+        "Camera Replacement and Upgrades",
+        "Data Storage and Backup Configuration",
+        "Preventive Security System Maintenance"
+],
     nextSteps:
       "Every property requires an assessment to determine camera placement and the right surveillance configuration.",
   },
@@ -132,9 +248,37 @@ export const projects = [
       "We design and develop mobile-first application experiences with a focus on usability, performance and scalability.",
     technologies: [
       "Mobile Apps",
-      "UI/UX",
+      "UI/UX Design",
       "Application Development",
-    ],
+      "Android App Development",
+      "iOS App Development",
+      "Cross-Platform App Development",
+      "React Native Development",
+      "Flutter Development",
+      "Mobile App Prototyping",
+      "Mobile App Architecture",
+      "API Development and Integration",
+      "Backend Development",
+      "Database Integration",
+      "JWT Authentication",
+      "Push Notification Integration",
+      "Payment Gateway Integration",
+      "Real-Time Messaging and Chat",
+      "Cloud Integration",
+      "Mobile App Security",
+      "Third-Party Service Integration",
+      "App Testing and Debugging",
+      "App Store Deployment",
+      "Google Play Store Deployment",
+      "Mobile App Maintenance",
+      "App Performance Optimization",
+      "App Updates and Upgrades",
+      "AI-Powered Mobile Applications",
+      "GPS and Location-Based Services",
+      "Offline-First Application Development",
+      "Mobile Dashboard Development",
+      "Enterprise Mobile Solutions"
+],
     overview:
       "We approach application development by understanding user needs, designing intuitive interfaces and building functional digital experiences.",
     objectives: [
@@ -144,11 +288,38 @@ export const projects = [
       "Build with future improvements in mind.",
     ],
     services: [
-      "Application planning",
-      "UI/UX design",
-      "Frontend development",
-      "Backend integration",
-    ],
+      "Application Planning",
+      "UI/UX Design",
+      "Frontend Development",
+      "Backend Development",
+      "API Development and Integration",
+      "RESTful API Development",
+      "JWT Authentication and Authorization",
+      "User Authentication Systems",
+      "Database Design and Management",
+      "Database Integration",
+      "Web Application Development",
+      "Mobile Application Development",
+      "Full-Stack Development",
+      "Admin Dashboard Development",
+      "User Dashboard Development",
+      "Payment Gateway Integration",
+      "Third-Party API Integration",
+      "Role-Based Access Control",
+      "Secure Login and Registration Systems",
+      "Real-Time Application Development",
+      "Cloud Integration",
+      "Application Testing and Debugging",
+      "Website Deployment and Hosting",
+      "Application Maintenance and Support",
+      "Performance Optimization",
+      "Software Updates and Upgrades",
+      "E-Commerce Application Development",
+      "Custom Software Development",
+      "Progressive Web App (PWA) Development",
+      "Software Security Implementation",
+      "Application Scalability Solutions"
+],
     nextSteps:
       "The application architecture and technology choices should reflect the project's requirements and expected users.",
   },
@@ -166,11 +337,114 @@ export const projects = [
       "Making useful decisions from large amounts of data can be difficult without the right analytical tools.",
     solution:
       "We explore machine learning workflows, data processing and predictive models to solve practical problems.",
-    technologies: [
-      "Python",
-      "Machine Learning",
-      "Data Analysis",
-    ],
+  technologies: [
+  // Programming Languages
+  "Python",
+  "R",
+  "SQL",
+
+  // AI & Machine Learning
+  "Artificial Intelligence (AI)",
+  "Machine Learning",
+  "Deep Learning",
+  "Neural Networks",
+  "Generative AI",
+  "Predictive Analytics",
+  "Predictive Modelling",
+  "Reinforcement Learning",
+  "Model Training and Evaluation",
+  "Model Optimization",
+  "Model Fine-Tuning",
+  "AI Model Deployment",
+
+  // Data Science & Analytics
+  "Data Analysis",
+  "Data Science",
+  "Data Visualization",
+  "Statistical Analysis",
+  "Data Mining",
+  "Data Cleaning and Preprocessing",
+  "Feature Engineering",
+  "Big Data Analytics",
+  "Business Intelligence",
+  "Exploratory Data Analysis (EDA)",
+
+  // AI Specializations
+  "Natural Language Processing (NLP)",
+  "Computer Vision",
+  "Image Recognition",
+  "Object Detection",
+  "Text Classification",
+  "Sentiment Analysis",
+  "Speech Recognition",
+  "Time Series Forecasting",
+  "Intelligent Recommendation Systems",
+
+  // Generative AI & LLMs
+  "Large Language Models (LLMs)",
+  "Retrieval-Augmented Generation (RAG)",
+  "AI Chatbot Development",
+  "AI Agents",
+  "Agentic AI",
+  "Prompt Engineering",
+  "LLM Integration",
+  "Vector Search",
+  "Semantic Search",
+  "AI API Integration",
+  "AI Workflow Automation",
+
+  // Machine Learning Frameworks
+  "TensorFlow",
+  "PyTorch",
+  "Keras",
+  "Scikit-learn",
+  "XGBoost",
+  "LightGBM",
+
+  // Data Processing & Visualization Tools
+  "Pandas",
+  "NumPy",
+  "Matplotlib",
+  "Seaborn",
+  "Plotly",
+  "Power BI",
+
+  // NLP & AI Frameworks
+  "Hugging Face",
+  "LangChain",
+  "LlamaIndex",
+  "spaCy",
+  "NLTK",
+
+  // Computer Vision Technologies
+  "OpenCV",
+  "YOLO",
+  "Image Processing",
+
+  // Vector Databases
+  "FAISS",
+  "ChromaDB",
+  "Pinecone",
+
+  // Backend & Deployment
+  "FastAPI",
+  "Flask",
+  "Streamlit",
+  "Docker",
+  "MLflow",
+  "MLOps",
+  "Model Monitoring",
+  "Cloud AI Deployment",
+
+  // Development & Research
+  "Jupyter Notebook",
+  "Google Colab",
+  "Kaggle",
+  "Git",
+  "GitHub",
+  "AI Research and Prototyping",
+  "Custom AI Solutions"
+],
     overview:
       "Our AI and machine learning approach begins with understanding the problem, preparing relevant data and selecting appropriate modelling techniques.",
     objectives: [
@@ -180,11 +454,42 @@ export const projects = [
       "Evaluate model performance.",
     ],
     services: [
-      "Data analysis",
-      "Predictive modelling",
-      "Machine learning development",
-      "AI solution exploration",
-    ],
+  "Data Analysis",
+  "Predictive Modelling",
+  "Machine Learning Development",
+  "AI Solution Exploration",
+  "Artificial Intelligence Development",
+  "Deep Learning Solutions",
+  "Data Science Consulting",
+  "Data Cleaning and Preprocessing",
+  "Exploratory Data Analysis",
+  "Data Visualization and Reporting",
+  "Statistical Analysis",
+  "Predictive Analytics",
+  "Business Intelligence Solutions",
+  "Natural Language Processing (NLP)",
+  "Computer Vision Solutions",
+  "AI Chatbot Development",
+  "Generative AI Development",
+  "Large Language Model (LLM) Integration",
+  "Retrieval-Augmented Generation (RAG)",
+  "AI Agent Development",
+  "Intelligent Recommendation Systems",
+  "Image Recognition and Object Detection",
+  "Sentiment Analysis and Text Classification",
+  "AI Workflow Automation",
+  "Custom AI Model Development",
+  "Machine Learning Model Training",
+  "Model Evaluation and Optimization",
+  "AI Model Deployment",
+  "Model Fine-Tuning",
+  "AI API Integration",
+  "Data Mining and Pattern Recognition",
+  "Time Series Forecasting",
+  "AI-Powered Application Development",
+  "MLOps and Model Monitoring",
+  "AI Research and Prototyping"
+],
     nextSteps:
       "The right model depends on the quality of the available data, the problem and the intended application.",
   },
@@ -203,10 +508,91 @@ export const projects = [
     solution:
       "We create responsive websites and web applications with modern interfaces, reliable functionality and room to grow.",
     technologies: [
-      "React",
-      "Node.js",
-      "Web Development",
-    ],
+  // Frontend Development
+  "HTML5",
+  "CSS3",
+  "JavaScript",
+  "TypeScript",
+  "React.js",
+  "Next.js",
+  "Vue.js",
+  "Tailwind CSS",
+  "Bootstrap",
+  "Material UI",
+  "Redux Toolkit",
+  "React Hooks",
+  "Responsive Web Design",
+
+  // Backend Development
+  "Node.js",
+  "Express.js",
+  "Python",
+  "Django",
+  "Flask",
+  "FastAPI",
+  "REST API Development",
+  "GraphQL",
+  "Microservices Architecture",
+
+  // Databases
+  "MongoDB",
+  "PostgreSQL",
+  "MySQL",
+  "Supabase",
+  "Firebase",
+  "Redis",
+
+  // Authentication & Security
+  "JWT Authentication",
+  "OAuth 2.0",
+  "Role-Based Access Control",
+  "Session Management",
+  "API Security",
+  "Authentication and Authorization",
+
+  // API & Integration
+  "RESTful APIs",
+  "API Development",
+  "API Integration",
+  "Third-Party API Integration",
+  "Webhooks",
+  "Socket.IO",
+  "WebSockets",
+
+  // Development Tools
+  "Git",
+  "GitHub",
+  "VS Code",
+  "Postman",
+  "npm",
+  "Vite",
+
+  // Deployment & Cloud
+  "Vercel",
+  "Render",
+  "Netlify",
+  "Docker",
+  "Cloud Deployment",
+  "CI/CD",
+
+  // Testing & Optimization
+  "Jest",
+  "Vitest",
+  "Cypress",
+  "Application Testing",
+  "Performance Optimization",
+  "SEO Optimization",
+  "Web Security",
+  "Progressive Web Apps (PWA)",
+
+  // Web Development Solutions
+  "Full-Stack Development",
+  "E-Commerce Development",
+  "Admin Dashboard Development",
+  "Content Management Systems",
+  "Real-Time Web Applications",
+  "Custom Web Application Development"
+],
     overview:
       "We build digital experiences around the needs of businesses and their customers, combining thoughtful interfaces with functional application development.",
     objectives: [

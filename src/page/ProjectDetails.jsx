@@ -1,6 +1,9 @@
 
 // src/pages/ProjectDetails.jsx
+
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
+
 import {
   ArrowLeft,
   ArrowRight,
@@ -10,6 +13,10 @@ import {
   Target,
   Lightbulb,
   Sparkles,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Images,
 } from "lucide-react";
 
 import { projects } from "../data/projects";
@@ -17,13 +24,15 @@ import { projects } from "../data/projects";
 export function ProjectDetails() {
   const { slug } = useParams();
 
+  const [activeImage, setActiveImage] = useState(0);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+
   const projectIndex = projects.findIndex(
     (project) => project.slug === slug
   );
 
   const project = projects[projectIndex];
 
-  // Handle invalid project URLs
   if (!project) {
     return (
       <section className="flex min-h-[70vh] items-center justify-center bg-[#080d18] px-6 text-center text-white">
@@ -48,33 +57,51 @@ export function ProjectDetails() {
     );
   }
 
+  // Backwards compatibility for projects that still have image instead of images
+  const gallery =
+    project.images?.length > 0
+      ? project.images
+      : [{ src: project.image, caption: project.title }];
+
   const previousProject =
     projects[(projectIndex - 1 + projects.length) % projects.length];
 
   const nextProject =
     projects[(projectIndex + 1) % projects.length];
 
+  const showPreviousImage = () => {
+    setActiveImage((current) =>
+      current === 0 ? gallery.length - 1 : current - 1
+    );
+  };
+
+  const showNextImage = () => {
+    setActiveImage((current) =>
+      current === gallery.length - 1 ? 0 : current + 1
+    );
+  };
+
+  const currentImage = gallery[activeImage];
+
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#080d18] text-white">
 
       {/* Background effects */}
       <div className="pointer-events-none absolute -left-40 top-40 h-96 w-96 rounded-full bg-blue-600/10 blur-[130px]" />
+
       <div className="pointer-events-none absolute -right-40 top-[600px] h-96 w-96 rounded-full bg-cyan-500/[0.07] blur-[130px]" />
 
       <div className="relative mx-auto max-w-7xl px-6 pb-24 pt-16">
 
         {/* Breadcrumb */}
-        {/*<div className="mb-12 flex flex-wrap items-center gap-3 text-sm text-gray-500">
-          <Link to="/" className="transition hover:text-blue-400">
+        <div className="mb-12 flex flex-wrap items-center gap-3 text-sm text-gray-500">
+          <Link to="/" className="hover:text-blue-400">
             Home
           </Link>
 
           <span>/</span>
 
-          <Link
-            to="/portfolio"
-            className="transition hover:text-blue-400"
-          >
+          <Link to="/portfolio" className="hover:text-blue-400">
             Portfolio
           </Link>
 
@@ -83,9 +110,9 @@ export function ProjectDetails() {
           <span className="text-blue-400">
             {project.title}
           </span>
-        </div>*/}
+        </div>
 
-        {/* Hero heading */}
+        {/* Project Header */}
         <div className="mb-12 grid items-end gap-8 lg:grid-cols-[1fr_auto]">
 
           <div>
@@ -94,7 +121,7 @@ export function ProjectDetails() {
               {project.category}
             </span>
 
-            <h1 className="mt-7 max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
+            <h1 className="mt-7 max-w-4xl text-4xl font-bold leading-tight sm:text-5xl md:text-6xl">
               {project.title}
             </h1>
 
@@ -114,27 +141,196 @@ export function ProjectDetails() {
           </div>
         </div>
 
-        {/* Main image */}
-        <div className="group relative mb-16 h-[300px] overflow-hidden rounded-3xl border border-white/10 sm:h-[450px] lg:h-[580px]">
-          <img
-            src={project.image}
-            alt={project.title}
-            className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105"
-          />
+        {/* MULTI-IMAGE GALLERY */}
+        <section className="mb-20">
 
-          <div className="absolute inset-0 bg-gradient-to-t from-[#080d18]/50 to-transparent" />
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <div className="flex items-center gap-3">
+                <Images className="text-blue-400" size={22} />
 
-          <div className="absolute bottom-6 left-6 rounded-xl border border-white/10 bg-black/50 px-5 py-3 backdrop-blur-lg">
-            <p className="text-xs uppercase tracking-widest text-gray-400">
-              Project Category
-            </p>
-            <p className="mt-1 font-semibold text-white">
-              {project.category}
-            </p>
+                <h2 className="text-xl font-bold">
+                  Project Gallery
+                </h2>
+              </div>
+
+              <p className="mt-2 text-sm text-gray-500">
+                Explore images from this project.
+              </p>
+            </div>
+
+            <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-gray-400">
+              {activeImage + 1} / {gallery.length} Images
+            </span>
           </div>
-        </div>
 
-        {/* Overview and project information */}
+          {/* Main Image */}
+          <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0c1423]">
+
+            <button
+              type="button"
+              onClick={() => setLightboxOpen(true)}
+              className="block h-[300px] w-full cursor-zoom-in sm:h-[450px] lg:h-[580px]"
+              aria-label="Enlarge project image"
+            >
+              <img
+                key={currentImage.src}
+                src={currentImage.src}
+                alt={currentImage.caption || project.title}
+                className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.02]"
+              />
+            </button>
+
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+
+            {/* Image caption */}
+            <div className="pointer-events-none absolute bottom-6 left-6 right-6 flex items-end justify-between gap-4">
+              <div>
+                <p className="text-xs uppercase tracking-widest text-blue-300">
+                  {project.category}
+                </p>
+
+                <p className="mt-2 text-lg font-semibold text-white">
+                  {currentImage.caption || project.title}
+                </p>
+              </div>
+
+              <span className="rounded-lg border border-white/20 bg-black/40 px-3 py-2 text-xs text-white backdrop-blur-md">
+                Click to enlarge
+              </span>
+            </div>
+
+            {/* Gallery controls */}
+            {gallery.length > 1 && (
+              <>
+                <button
+                  type="button"
+                  onClick={showPreviousImage}
+                  aria-label="Previous image"
+                  className="absolute left-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-md transition hover:bg-blue-600"
+                >
+                  <ChevronLeft size={23} />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={showNextImage}
+                  aria-label="Next image"
+                  className="absolute right-4 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-md transition hover:bg-blue-600"
+                >
+                  <ChevronRight size={23} />
+                </button>
+              </>
+            )}
+          </div>
+
+          {/* Thumbnail Gallery */}
+          {gallery.length > 1 && (
+            <div className="mt-5 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-5">
+
+              {gallery.map((item, index) => (
+                <button
+                  key={`${item.caption}-${index}`}
+                  type="button"
+                  onClick={() => setActiveImage(index)}
+                  aria-label={`View image ${index + 1}`}
+                  aria-pressed={activeImage === index}
+                  className={`group relative h-24 overflow-hidden rounded-xl border-2 transition-all sm:h-28 ${
+                    activeImage === index
+                      ? "border-blue-500"
+                      : "border-white/10 hover:border-white/40"
+                  }`}
+                >
+                  <img
+                    src={item.src}
+                    alt={item.caption || `${project.title} image ${index + 1}`}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition duration-500 group-hover:scale-110"
+                  />
+
+                  <div className={`absolute inset-0 transition ${
+                    activeImage === index
+                      ? "bg-blue-500/10"
+                      : "bg-black/30 group-hover:bg-transparent"
+                  }`} />
+
+                  <span className="absolute bottom-2 right-2 rounded bg-black/60 px-2 py-1 text-[10px] text-white">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                </button>
+              ))}
+
+            </div>
+          )}
+
+          {/* Image counter */}
+          <div className="mt-4 flex items-center justify-between text-xs text-gray-500">
+            <span>{currentImage.caption || project.title}</span>
+            <span>{gallery.length} project images</span>
+          </div>
+        </section>
+
+        {/* Lightbox */}
+        {lightboxOpen && (
+          <div
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 p-4 backdrop-blur-xl"
+            onClick={() => setLightboxOpen(false)}
+          >
+            <button
+              type="button"
+              onClick={() => setLightboxOpen(false)}
+              aria-label="Close image viewer"
+              className="absolute right-5 top-5 z-10 rounded-full bg-white/10 p-3 text-white hover:bg-red-500"
+            >
+              <X size={23} />
+            </button>
+
+            <div
+              className="relative flex max-h-[90vh] w-full max-w-6xl flex-col items-center"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <img
+                src={currentImage.src}
+                alt={currentImage.caption || project.title}
+                className="max-h-[78vh] max-w-full rounded-xl object-contain"
+              />
+
+              <div className="mt-5 text-center">
+                <p className="font-semibold text-white">
+                  {currentImage.caption || project.title}
+                </p>
+
+                <p className="mt-2 text-sm text-gray-500">
+                  {activeImage + 1} of {gallery.length}
+                </p>
+              </div>
+
+              {gallery.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={showPreviousImage}
+                    aria-label="Previous image"
+                    className="absolute left-0 top-1/2 -translate-y-1/2 rounded-full bg-white/10 p-3 text-white hover:bg-blue-600 sm:-left-14"
+                  >
+                    <ChevronLeft size={25} />
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={showNextImage}
+                    aria-label="Next image"
+                    className="absolute right-0 top-1/2 -translate-y-1/2 rounded-full bg-white/10 p-3 text-white hover:bg-blue-600 sm:-right-14"
+                  >
+                    <ChevronRight size={25} />
+                  </button>
+                </>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* PROJECT INFORMATION */}
         <div className="grid gap-12 lg:grid-cols-[1.3fr_0.7fr]">
 
           <div>
@@ -157,10 +353,7 @@ export function ProjectDetails() {
             {/* Challenge */}
             <div className="mb-10 rounded-2xl border border-white/[0.08] bg-white/[0.025] p-7">
               <div className="mb-4 flex items-center gap-3">
-                <div className="rounded-xl bg-orange-500/10 p-3 text-orange-400">
-                  <Target size={21} />
-                </div>
-
+                <Target size={22} className="text-orange-400" />
                 <h3 className="text-xl font-bold">
                   The Challenge
                 </h3>
@@ -172,12 +365,9 @@ export function ProjectDetails() {
             </div>
 
             {/* Solution */}
-            <div className="mb-10 rounded-2xl border border-blue-500/20 bg-gradient-to-br from-blue-500/[0.08] to-transparent p-7">
+            <div className="mb-10 rounded-2xl border border-blue-500/20 bg-blue-500/[0.06] p-7">
               <div className="mb-4 flex items-center gap-3">
-                <div className="rounded-xl bg-blue-500/10 p-3 text-blue-400">
-                  <Lightbulb size={21} />
-                </div>
-
+                <Lightbulb size={22} className="text-blue-400" />
                 <h3 className="text-xl font-bold">
                   Our Approach
                 </h3>
@@ -196,10 +386,7 @@ export function ProjectDetails() {
 
               <div className="space-y-4">
                 {project.objectives.map((objective, index) => (
-                  <div
-                    key={index}
-                    className="flex items-start gap-3"
-                  >
+                  <div key={index} className="flex items-start gap-3">
                     <CheckCircle2
                       size={19}
                       className="mt-1 shrink-0 text-blue-400"
@@ -214,11 +401,10 @@ export function ProjectDetails() {
             </div>
           </div>
 
-          {/* Project sidebar */}
+          {/* Sidebar */}
           <aside className="space-y-6">
 
             <div className="rounded-2xl border border-white/10 bg-[#0c1423] p-7">
-
               <h3 className="mb-6 text-xl font-bold">
                 Project Information
               </h3>
@@ -253,7 +439,6 @@ export function ProjectDetails() {
               </div>
             </div>
 
-            {/* Services */}
             <div className="rounded-2xl border border-white/10 bg-[#0c1423] p-7">
               <h3 className="mb-5 text-xl font-bold">
                 Services Involved
@@ -261,10 +446,7 @@ export function ProjectDetails() {
 
               <div className="space-y-4">
                 {project.services.map((service) => (
-                  <div
-                    key={service}
-                    className="flex items-center gap-3 text-sm text-gray-400"
-                  >
+                  <div key={service} className="flex items-center gap-3 text-sm text-gray-400">
                     <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
                     {service}
                   </div>
@@ -272,7 +454,6 @@ export function ProjectDetails() {
               </div>
             </div>
 
-            {/* Technologies */}
             <div className="rounded-2xl border border-white/10 bg-[#0c1423] p-7">
               <h3 className="mb-5 text-xl font-bold">
                 Technologies & Expertise
@@ -292,7 +473,7 @@ export function ProjectDetails() {
           </aside>
         </div>
 
-        {/* Additional information */}
+        {/* Looking Ahead */}
         <div className="mt-16 rounded-3xl border border-white/10 bg-white/[0.025] p-8 sm:p-10">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">
             Looking Ahead
@@ -307,7 +488,7 @@ export function ProjectDetails() {
           </p>
         </div>
 
-        {/* Previous and next project navigation */}
+        {/* Previous and Next Projects */}
         <div className="mt-20 border-t border-white/10 pt-10">
 
           <div className="mb-8 flex items-center justify-between">
@@ -336,7 +517,7 @@ export function ProjectDetails() {
 
               <div className="flex items-center gap-4">
                 <img
-                  src={previousProject.image}
+                  src={previousProject.images?.[0]?.src || previousProject.image}
                   alt={previousProject.title}
                   className="h-16 w-20 rounded-xl object-cover"
                 />
@@ -345,13 +526,12 @@ export function ProjectDetails() {
                   <p className="text-xs text-blue-400">
                     {previousProject.category}
                   </p>
-
-                  <h3 className="mt-1 font-semibold transition group-hover:text-blue-400">
+                  <h3 className="mt-1 font-semibold group-hover:text-blue-400">
                     {previousProject.title}
                   </h3>
                 </div>
 
-                <ArrowLeft className="shrink-0 text-gray-500 transition group-hover:-translate-x-1 group-hover:text-blue-400" />
+                <ArrowLeft className="shrink-0 text-gray-500" />
               </div>
             </Link>
 
@@ -369,19 +549,18 @@ export function ProjectDetails() {
                   <p className="text-xs text-blue-400">
                     {nextProject.category}
                   </p>
-
-                  <h3 className="mt-1 font-semibold transition group-hover:text-blue-400">
+                  <h3 className="mt-1 font-semibold group-hover:text-blue-400">
                     {nextProject.title}
                   </h3>
                 </div>
 
                 <img
-                  src={nextProject.image}
+                  src={nextProject.images?.[0]?.src || nextProject.image}
                   alt={nextProject.title}
                   className="h-16 w-20 rounded-xl object-cover"
                 />
 
-                <ArrowUpRight className="shrink-0 text-gray-500 transition group-hover:translate-x-1 group-hover:text-blue-400" />
+                <ArrowUpRight className="shrink-0 text-gray-500" />
               </div>
             </Link>
 
@@ -400,8 +579,7 @@ export function ProjectDetails() {
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl leading-8 text-gray-400">
-            Let's discuss your next project and create something
-            meaningful together.
+            Let's discuss your next project and create something meaningful together.
           </p>
 
           <Link
