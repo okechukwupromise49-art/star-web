@@ -26,14 +26,14 @@ const quickLinks = [
   { name: "About Us", path: "/about" },
   { name: "Our Services", path: "/service" },
   { name: "Our Clients", path: "/clients" },
-  { name: "Get Started", path: "/apply" },
+  { name: "Get Started", path: "/book" },
 ];
 
 const socialLinks = [
-  { name: "Facebook", label: "f", url: "#" },
+  { name: "Facebook", label: "f", url: "https://web.facebook.com/profile.php?id=100088383230982" },
   { name: "X", label: "𝕏", url: "#" },
-  { name: "LinkedIn", label: "in", url: "#" },
-  { name: "Instagram", label: "◎", url: "#" },
+  { name: "LinkedIn", label: "in", url: "https://www.linkedin.com/in/promise-okehukwu-066a32401/" },
+  { name: "Instagram", label: "◎", url: "https://www.linkedin.com/in/promise-okehukwu-066a32401/" },
 ];
 
 export function Footer() {
@@ -71,7 +71,7 @@ export function Footer() {
             </div>
 
             <Link
-              to="/apply"
+              to="/book"
               className="group inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg shadow-blue-600/20 transition-all duration-300 hover:-translate-y-1"
             >
               Start a Project
@@ -191,14 +191,9 @@ export function Footer() {
                     href="mailto:okechukwupromise49@gmail.com"
                     className="block text-sm break-all hover:text-blue-400 transition-colors mb-2"
                   >
-                    okechukwupromise49@gmail.com
+                    starthera7@gmail.com
                   </a>
-                  <a
-                    href="mailto:akinolaeniola693@gmail.com"
-                    className="block text-sm break-all hover:text-blue-400 transition-colors"
-                  >
-                    akinolaeniola693@gmail.com
-                  </a>
+                  
                 </div>
               </div>
 
@@ -210,17 +205,12 @@ export function Footer() {
                   <p className="text-white text-sm font-medium mb-2">
                     Phone Numbers
                   </p>
-                  <a
-                    href="tel:+2347032177515"
-                    className="block text-sm hover:text-blue-400 transition-colors mb-2"
-                  >
-                    +234 703 2177 515
-                  </a>
+                  
                   <a
                     href="tel:+2347015770041"
                     className="block text-sm hover:text-blue-400 transition-colors"
                   >
-                    +234 701 577 0041
+                    +234 904 915 3775
                   </a>
                 </div>
               </div>

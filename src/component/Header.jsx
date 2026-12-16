@@ -95,7 +95,7 @@ export function Heading() {
           {/* ================= DESKTOP CTA ================= */}
           <div className="hidden lg:block">
             <Link
-              to="/apply"
+              to="/book"
               className="group inline-flex items-center gap-3 rounded-xl border border-blue-400/20 bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/15 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-300/40 hover:bg-blue-500 hover:shadow-blue-500/25"
             >
               Let's Talk
@@ -170,7 +170,7 @@ export function Heading() {
 
               {/* Mobile CTA */}
               <Link
-                to="/apply"
+                to="/book"
                 onClick={closeMenu}
                 className="mt-5 flex w-full items-center justify-center gap-3 rounded-xl bg-blue-600 px-5 py-4 text-sm font-semibold text-white transition-all hover:bg-blue-500"
               >

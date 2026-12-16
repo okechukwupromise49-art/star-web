@@ -169,7 +169,7 @@ function ServiceCard({ service }) {
         </p>
 
         <Link
-          to={`/apply?service=${encodeURIComponent(service.title)}`}
+          to={`/book?service=${encodeURIComponent(service.title)}`}
           className="mt-6 flex items-center justify-between border-t border-white/10 pt-5 text-sm font-semibold text-blue-400 transition-colors hover:text-white"
         >
           Discuss this service
@@ -274,7 +274,7 @@ export function Service() {
             </p>
 
             <Link
-              to="/apply"
+              to="/book"
               className="mt-8 inline-flex items-center gap-3 rounded-xl bg-blue-600 px-7 py-4 text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-500"
             >
               Start a Project
